@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 5144, "objective": 5144, "improves_record": true, "message": "One simple amplitude pole is enclosed for every allowed coefficient tuple"}
